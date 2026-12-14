@@ -1,0 +1,18 @@
+[package]
+name = "faa-tfr"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+description = "Is this point inside an FAA Temporary Flight Restriction right now? Reads the faa-tfr-geojson feed (every current TFR with altitudes and UTC times) and answers point, altitude and time queries. No HTTP client: bring your own bytes."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/Mattbusel/faa-tfr"
+homepage = "https://uas.tensorust.com/?channel=faa-tfr-crate&utm_source=faa-tfr-crate"
+documentation = "https://docs.rs/faa-tfr"
+readme = "README.md"
+keywords = ["tfr", "faa", "airspace", "drone", "aviation"]
+categories = ["aerospace", "science::geo", "parser-implementations"]
+exclude = [".github/"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
